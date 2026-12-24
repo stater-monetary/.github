@@ -9,7 +9,7 @@
 * **Zero Energy Waste:** Mining-free architecture designed for lightweight BFT consensus, zero-fee micro-retail utility (`<100 STR`), and privacy-preserving tax compliance.
 
 ### Primary Repository
-* **[`stater-monetary/stater`](https://github.com)** — Foundational manifesto, `v2.0` mathematical specifications, engineering roadmap, and 64-bit cross-model benchmark audits.
+* **[`stater-monetary/stater`](https://github.com/stater-monetary/stater)** — Foundational manifesto, `v2.0` mathematical specifications, engineering roadmap, and 64-bit cross-model benchmark audits.
 
 ---
 *Initiated by Rana Halder (`rh-devlab`) • Open-source under Apache License 2.0.*
